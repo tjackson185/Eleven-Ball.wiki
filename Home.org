@@ -1,7 +1,7 @@
 * Eleven-Ball  *** wiki!
 
 
-![full screen Game board Image](https://github.com/tjackson185/Eleven-Ball/assets/161369574/7e77c844-19a8-45db-a7ea-a39c13275323)### 
+[[https://github.com/tjackson185/Eleven-Ball/blob/main/Eleven%20Ball/images/FullScreen.PNG]]
 
 
         *Object of the Game:* 
