@@ -3,7 +3,7 @@
 ***  wiki
 
 
-[[https://github.com/tjackson185/Eleven-Ball/blob/main/Eleven%20Ball/images/FullScreen3.png]]
+[[https://github.com/tjackson185/Eleven-Ball/blob/main/images/FullScreen3.png]]
 
 
         *Object of the Game:* 
@@ -16,3 +16,4 @@
 
 
 [[https://github.com/tjackson185/Eleven-Ball/tree/main/Eleven%20Ball][Eleven-Ball Files & Folders]]
+[[https://tjackson185.github.io/Eleven-Ball/][Eleven Ball ]]  
