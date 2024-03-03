@@ -19,4 +19,4 @@ Eleven-Ball [source code](https://github.com/tjackson185/Eleven-Ball)
 
 Give [Eleven Ball ](https://tjackson185.github.io/Eleven-Ball/) a Try.
 ****
-### Return to [Home Wiki](https://github.com/tjackson185/Home-Landing/wiki/Home/_edit)
+### Return to [Home Wiki](https://github.com/tjackson185/Home-Landing/wiki/Home-Wiki)
