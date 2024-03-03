@@ -1,12 +1,12 @@
-* Eleven-Ball  
+# Eleven-Ball  
 
-***  wiki
+*** 
 
 
 [[https://github.com/tjackson185/Eleven-Ball/blob/main/images/FullScreen3.png]]
 
 
-        *Object of the Game:* 
+###        Object of the Game: 
 
            Number on the ball indicates its value. There are 21 ball on the board plus 60 balls to be cycled into play. 
            The player can select any combination of balls as long as the total is equal to eleven. Repeat this process as many
@@ -15,7 +15,8 @@
            must be achieved to move on to the next round.
 
 
-[[https://github.com/tjackson185/Eleven-Ball/tree/main/Eleven%20Ball][Eleven-Ball Files & Folders]]
+Eleven-Ball [source code](https://github.com/tjackson185/Eleven-Ball/tree/main/Eleven%20Ball)
 
-Give Eleven Ball a Try.
-[[https://tjackson185.github.io/Eleven-Ball/][Eleven Ball ]]  
+Give [Eleven Ball ](https://tjackson185.github.io/Eleven-Ball/) a Try.
+****
+### Return to [Home Wiki](https://github.com/tjackson185/Home-Landing/wiki/Home/_edit)
