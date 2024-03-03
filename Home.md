@@ -14,9 +14,12 @@
            reaches zero. If the board is cleared the round can be won as well. Depending on the difficulty selected certain amount
            must be achieved to move on to the next round.
 
+Take a look at [how Eleven Ball is played.](https://github.com/tjackson185/Eleven-Ball/wiki/How-Game-Works)
+
+Give [Eleven Ball ](https://tjackson185.github.io/Eleven-Ball/) a Try.
 
 Eleven-Ball [source code](https://github.com/tjackson185/Eleven-Ball)
 
-Give [Eleven Ball ](https://tjackson185.github.io/Eleven-Ball/) a Try.
+
 ****
 ### Return to [Home Wiki](https://github.com/tjackson185/Home-Landing/wiki/Home-Wiki)
