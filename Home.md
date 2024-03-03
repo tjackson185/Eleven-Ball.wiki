@@ -15,7 +15,7 @@
            must be achieved to move on to the next round.
 
 
-Eleven-Ball [source code](https://github.com/tjackson185/Eleven-Ball/tree/main/Eleven%20Ball)
+Eleven-Ball [source code](https://github.com/tjackson185/Eleven-Ball)
 
 Give [Eleven Ball ](https://tjackson185.github.io/Eleven-Ball/) a Try.
 ****
